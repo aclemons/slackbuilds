@@ -26,9 +26,9 @@ cd $(dirname $0) ; CWD=$(pwd)
 
 PRGNAM=ddbsh
 SRCNAM=dynamodb-shell
-VERSION=${VERSION:-0.8.1}
+VERSION=${VERSION:-0.12.9}
 AWS_SDK_VERSION=${AWS_SDK_VERSION:-1.11.939}
-BUILD=${BUILD:-12}
+BUILD=${BUILD:-1}
 TAG=${TAG:-_acl}
 PKGTYPE=${PKGTYPE:-tgz}
 
@@ -110,8 +110,8 @@ cd build
     -DCMAKE_INSTALL_PREFIX=/usr \
     -DLIB_SUFFIX=${LIBDIRSUFFIX} \
     -DMAN_INSTALL_DIR=/usr/man \
-    -DCMAKE_PREFIX_PATH="../aws-sdk/lib${LIBDIRSUFFIX}/cmake;../aws-sdk/lib${LIBDIRSUFFIX}/" \
-    -DCMAKE_BUILD_TYPE=Release ../ddbsh
+    -DCMAKE_PREFIX_PATH="$(pwd)/../aws-sdk" \
+    -DCMAKE_BUILD_TYPE=Release ../
   make
   make install/strip DESTDIR=$PKG
 cd ..
