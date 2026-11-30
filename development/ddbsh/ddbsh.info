@@ -4,7 +4,7 @@ HOMEPAGE="https://github.com/awslabs/dynamodb-shell"
 DOWNLOAD="https://github.com/awslabs/dynamodb-shell/archive/v0.12.9/dynamodb-shell-0.12.9.tar.gz \
           https://github.com/aws/aws-sdk-cpp/archive/1.11.940/aws-sdk-cpp-1.11.940.tar.gz"
 MD5SUM="c12ae6349fa863986432bd9c8b6c57d4 \
-        a98ea8697a579ddf22a678cc4b66e75c"
+        ace6bfa90784aa05d9256bff0bb47d4e"
 DOWNLOAD_x86_64=""
 MD5SUM_x86_64=""
 REQUIRES=""
