@@ -1,5 +1,5 @@
 PRGNAM="ddbsh"
-VERSION="0.12.9"
+VERSION="0.12.10"
 HOMEPAGE="https://github.com/awslabs/dynamodb-shell"
 DOWNLOAD="https://github.com/awslabs/dynamodb-shell/archive/v0.12.9/dynamodb-shell-0.12.9.tar.gz \
           https://github.com/aws/aws-sdk-cpp/archive/1.11.939/aws-sdk-cpp-1.11.939.tar.gz"
