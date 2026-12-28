@@ -51,10 +51,10 @@ FFVERSION=153.9.0esr
 # renovate: datasource=repology depName=slackware_15_0/mozilla-thunderbird versioning=loose
 TBVERSION=153.9.0esr
 # renovate: datasource=repology depName=slackware_15_0/seamonkey versioning=loose
-SMVERSION=2.53.24
+SMVERSION=2.53.25
 
 # seamonkey moved to an s3 bucket and needs changes
-# https://archive.seamonkey-project.org/#releases/2.53.24/langpack/
+# https://archive.seamonkey-project.org/#releases/2.53.25/langpack/
 for key_value in "mozilla-firefox:$FFVERSION" "mozilla-thunderbird:$TBVERSION" "seamonkey:$SMVERSION" ; do
   app="$(echo "$key_value" | cut -d: -f1)"
   version="$(echo "$key_value" | cut -d: -f2)"
