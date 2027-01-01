@@ -1,12 +1,12 @@
 PRGNAM="fleet-bin"
-VERSION="4.96.0"
+VERSION="5.0.1"
 HOMEPAGE="https://github.com/fleetdm/fleet"
 DOWNLOAD="UNSUPPORTED"
 MD5SUM=""
-DOWNLOAD_x86_64="https://github.com/fleetdm/fleet/releases/download/fleet-v4.96.0/fleetctl_v4.96.0_linux_amd64.tar.gz \
-                 https://github.com/fleetdm/fleet/releases/download/fleet-v4.96.0/fleet_v4.96.0_linux.tar.gz"
-MD5SUM_x86_64="4169e7b051fb10f45ff568cf9b66a413 \
-               682f45aa6701725ffe180525dab410e1"
+DOWNLOAD_x86_64="https://github.com/fleetdm/fleet/releases/download/fleet-v5.0.1/fleetctl_v5.0.1_linux_amd64.tar.gz \
+                 https://github.com/fleetdm/fleet/releases/download/fleet-v5.0.1/fleet_v5.0.1_linux.tar.gz"
+MD5SUM_x86_64="07da784f9ba62857b2e3a86d75d01dff \
+               f4c68ce641612db56275701c9493ab09"
 REQUIRES=""
 MAINTAINER="Andrew Clemons"
 EMAIL="andrew.clemons@gmail.com"
