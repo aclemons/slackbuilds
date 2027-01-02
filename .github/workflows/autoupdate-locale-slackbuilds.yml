@@ -59,7 +59,7 @@ jobs:
           git commit -m "network/seamonkey-l10n-*: Updated for version $SMVERSION." || true
 
       - name: Create Pull Request
-        uses: peter-evans/create-pull-request@e5b5aa8e18f676760a46ca8f5678522165749f77 # v8.1.5
+        uses: peter-evans/create-pull-request@ed93a59139395e0bda6bede05b747788823fdab4 # v8.1.7
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           title: "[auto] Update locale slackbuilds based on latest ChangeLog.txt."
